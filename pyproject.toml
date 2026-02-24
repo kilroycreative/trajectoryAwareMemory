@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "context-memory"
 version = "0.1.0"
-description = "Trajectory-aware context infrastructure for fixed-context-window LLMs"
+description = "Trajectory-aware context infrastructure for fixed-context-window LLMs: only place segments in the context window that are semantically relevant to the active conversation flow, and avoid dropping useful information in favor of unrelated content."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

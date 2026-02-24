@@ -1,6 +1,6 @@
 # Context Memory
 
-Trajectory-aware context infrastructure for fixed-context-window LLMs. Use a 1M-token (or any) context budget optimally: only fill it with content **relevant to the current conversational trajectory**, and never drop relevant content in favor of irrelevant.
+Trajectory-aware context infrastructure for fixed-context-window LLMs: only place segments in the context window that are semantically relevant to the active conversation flow, and avoid dropping useful information in favor of unrelated content. The library tracks semantic focus over time and selects by relevance to that focus, so the model receives only what matters for the current turn.
 
 **Status:** Alpha. Core API stable. Benchmarks (trajectory shift, long-context), design docs, and OpenClaw integration guide included. MIT licensed; see [CONTRIBUTING.md](CONTRIBUTING.md) to run tests and evals.
 
